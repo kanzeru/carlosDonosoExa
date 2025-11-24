@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" type="text/css" href="static/static.css">
+</head>
+<body>
+<div class="container">
+    <form method="POST" action="ejercicio2">
+    <div class="formulario">
+        <div class="h1">
+            <h1>Inicio de sesion</h1>
+        </div>
+        <div class="nombre">
+            <label for="nombre">Ingresa tu nombre</label><br>
+            <input type="text" name="nombre" required>
+        </div>
+        <div class="edad">
+            <label for="password">Ingresa tu contraseña</label><br>
+            <input type="password" name="password" required>
+        </div>
+        <div class="btn_verificar">
+            <button type="submit" class="btn">Verificar</button>
+            <a href="/" class="btn">Volver</a>
+        </div>
+        {% if nombre %}
+        {{ mensaje }}
+        {% endif %}
+        {% if error %}
+        <div class="error-message">
+        {{ error }}
+        </div>
+        {% endif %}
+    </div>
+</div>
+</body>
+</html>
